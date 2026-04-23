@@ -1,0 +1,25 @@
+{
+  "common": {
+    "title": "Yatra AI",
+    "tagline": "Your Personalized Indian Travel Planner",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Plan My Trip"
+  },
+  "stage1": {
+    "welcome": "Where would you like to go?",
+    "voice_hint": "Tap the mic and say 'Plan a trip to Manali'",
+    "budget": "Budget Tier",
+    "economy": "Economy",
+    "moderate": "Moderate",
+    "luxury": "Luxury",
+    "group_size": "Group Size",
+    "dates": "Travel Dates",
+    "dietary": "Dietary Preferences",
+    "destination_type": "Type of Destination",
+    "mountains": "Mountains",
+    "beaches": "Beaches",
+    "pilgrimage": "Pilgrimage",
+    "adventure": "Adventure"
+  }
+}
